@@ -6,9 +6,10 @@ This application contains two main parts:
 
 Here you can see a screenshot about the detection page:
 
-<img src="https://github.com/szaza/java-tensorflow-spring/blob/master/sample/object-detection-page.jpg" alt="TensorFlow Java API object detection page" title="TensorFlow Java API object detection page" width="600"/><br/>
+<img src="https://github.com/szaza/java-tensorflow-spring/blob/master/sample/object-detection-page.jpg" alt="TensorFlow Java API object detection page" title="TensorFlow Java API object detection page" width="600"/>
+
 #### Compile and run
-To compile and run the project please see the full description on the page: [Tensorflow Java Tutorial](https://github.com/szaza/tensorflow-java-examples-spring)
+To compile and run the project please see the full description on the [Tensorflow Java Tutorial](https://github.com/szaza/tensorflow-java-examples-spring) page.
 
 #### Demo application
 You can also try it out, this project is accessible on the following links:
